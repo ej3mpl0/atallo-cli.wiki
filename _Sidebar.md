@@ -1,22 +1,24 @@
-**[Atallo · Inicio](https://github.com/ej3mpl0/atallo-cli/wiki/Home)** · [En castellano](https://github.com/ej3mpl0/atallo-cli/wiki/En-castellano)
+**[Atallo wiki](https://github.com/ej3mpl0/atallo-cli/wiki/Home)** · [Open the app](https://atallo-cli.vercel.app/)
 
-**Usar Atallo**
+**Using Atallo**
 
-- [Primeiros pasos](https://github.com/ej3mpl0/atallo-cli/wiki/Primeiros-pasos)
-- [Pesca no mar · PE405A](https://github.com/ej3mpl0/atallo-cli/wiki/Pesca-no-mar-PE405A)
-- [Pesca fluvial · MT806A](https://github.com/ej3mpl0/atallo-cli/wiki/Pesca-fluvial-MT806A)
-- [Modelos e anexos](https://github.com/ej3mpl0/atallo-cli/wiki/Modelos-e-anexos)
-- [Calendario e historial](https://github.com/ej3mpl0/atallo-cli/wiki/Calendario-e-historial)
-- [Actualizar os datos](https://github.com/ej3mpl0/atallo-cli/wiki/Actualizar-os-datos)
+- [Getting started](https://github.com/ej3mpl0/atallo-cli/wiki/Getting-started)
+- [Language guide](https://github.com/ej3mpl0/atallo-cli/wiki/Language-guide)
+- [Sea fishing · PE405A](https://github.com/ej3mpl0/atallo-cli/wiki/Sea-fishing-licence-PE405A)
+- [Freshwater fishing · MT806A](https://github.com/ej3mpl0/atallo-cli/wiki/Freshwater-fishing-licence-MT806A)
+- [Forms and attachments](https://github.com/ej3mpl0/atallo-cli/wiki/Forms-and-attachments)
+- [Calendar and change history](https://github.com/ej3mpl0/atallo-cli/wiki/Calendar-and-change-history)
+- [Catalogue updates](https://github.com/ej3mpl0/atallo-cli/wiki/Catalogue-updates)
 
-**Axuda**
+**Help**
 
-- [Privacidade](https://github.com/ej3mpl0/atallo-cli/wiki/Privacidade)
-- [Preguntas frecuentes](https://github.com/ej3mpl0/atallo-cli/wiki/Preguntas-frecuentes)
-- [Fontes e licenzas](https://github.com/ej3mpl0/atallo-cli/wiki/Fontes-e-licenzas)
+- [Privacy](https://github.com/ej3mpl0/atallo-cli/wiki/Privacy)
+- [Frequently asked questions](https://github.com/ej3mpl0/atallo-cli/wiki/Frequently-asked-questions)
+- [Sources and licences](https://github.com/ej3mpl0/atallo-cli/wiki/Sources-and-licences)
 
-**Referencia técnica**
+**Technical reference**
 
 - [Terminal](https://github.com/ej3mpl0/atallo-cli/wiki/Terminal)
-- [API local](https://github.com/ej3mpl0/atallo-cli/wiki/API-local)
-- [Desenvolvemento](https://github.com/ej3mpl0/atallo-cli/wiki/Desenvolvemento)
+- [Agent skill and MCP](https://github.com/ej3mpl0/atallo-cli/wiki/Agent-skill-and-MCP)
+- [Local API](https://github.com/ej3mpl0/atallo-cli/wiki/Local-API)
+- [Development](https://github.com/ej3mpl0/atallo-cli/wiki/Development)

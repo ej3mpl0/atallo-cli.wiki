@@ -1,24 +1,26 @@
-## Benvida á wiki de Atallo
+## What would you like to do?
 
-Queres sacar a licenza de pesca, renovar un título ou saber que documentos che van pedir? Atallo axúdache a dar co trámite da Xunta, preparar os datos no teu equipo e chegar ao servizo que o xestiona. É un proxecto independente. **Atallo non presenta solicitudes.** Para rematar, usa a canle oficial e garda o xustificante de rexistro.
+**[Open Atallo in your browser](https://atallo-cli.vercel.app/)** · [Download the CLI](https://github.com/ej3mpl0/atallo-cli/releases/latest) · [Run it locally](https://github.com/ej3mpl0/atallo-cli/wiki/Getting-started) · [Use the agent skill and MCP](https://github.com/ej3mpl0/atallo-cli/wiki/Agent-skill-and-MCP)
 
-**¿Prefieres el castellano?** [Bienvenida, instalación y guías de pesca en castellano](https://github.com/ej3mpl0/atallo-cli/wiki/En-castellano). En la aplicación, pulsa **ES** o añade `--es` a la orden.
+Atallo helps you find a procedure in the Xunta de Galicia’s public catalogue, check when applications open and prepare the paperwork on your device. The [getting started guide](https://github.com/ej3mpl0/atallo-cli/wiki/Getting-started) walks you through a fishing licence application using sample data.
 
-### Por onde comezo?
+**Ready to apply?** Follow the link on the procedure page to the official service. Sign and submit there, then keep the registration receipt. Atallo is an independent guide and cannot file an application for you.
 
-| Quero… | Ir a |
+| I want to… | Open this guide |
 | --- | --- |
-| Probar Atallo sen introducir datos persoais | [Primeiros pasos](https://github.com/ej3mpl0/atallo-cli/wiki/Primeiros-pasos) |
-| Pescar con cana desde a costa | [Pesca no mar e pagamento en SIPMAR · PE405A](https://github.com/ej3mpl0/atallo-cli/wiki/Pesca-no-mar-PE405A) |
-| Pescar nun río ou nun encoro | [Licenza de pesca continental · MT806A](https://github.com/ej3mpl0/atallo-cli/wiki/Pesca-fluvial-MT806A) |
-| Saber que PDF debo usar e que anexos me corresponden | [Modelos e anexos](https://github.com/ej3mpl0/atallo-cli/wiki/Modelos-e-anexos) |
-| Borrar o perfil ou pechar unha sesión | [Privacidade](https://github.com/ej3mpl0/atallo-cli/wiki/Privacidade) |
-| Comprobar un prazo ou atopar unha convocatoria anterior | [Calendario e historial](https://github.com/ej3mpl0/atallo-cli/wiki/Calendario-e-historial) |
-| Resolver un problema | [Preguntas frecuentes](https://github.com/ej3mpl0/atallo-cli/wiki/Preguntas-frecuentes) · [Fontes oficiais](https://github.com/ej3mpl0/atallo-cli/wiki/Fontes-e-licenzas) |
+| Find a procedure by name or code | [Getting started](https://github.com/ej3mpl0/atallo-cli/wiki/Getting-started) |
+| Understand the Galician and Spanish buttons | [Language guide](https://github.com/ej3mpl0/atallo-cli/wiki/Language-guide) |
+| Fish from the coast | [Sea fishing licence · PE405A](https://github.com/ej3mpl0/atallo-cli/wiki/Sea-fishing-licence-PE405A) |
+| Fish in a river or reservoir | [Freshwater fishing licence · MT806A](https://github.com/ej3mpl0/atallo-cli/wiki/Freshwater-fishing-licence-MT806A) |
+| Fill in a PDF, choose attachments or resume a saved copy | [Forms and attachments](https://github.com/ej3mpl0/atallo-cli/wiki/Forms-and-attachments) |
+| Save a deadline, see what changed or find an older listing | [Calendar and change history](https://github.com/ej3mpl0/atallo-cli/wiki/Calendar-and-change-history) |
+| Refresh the catalogue or work offline | [Catalogue updates](https://github.com/ej3mpl0/atallo-cli/wiki/Catalogue-updates) |
+| Clear my profile or end a linked session | [Privacy](https://github.com/ej3mpl0/atallo-cli/wiki/Privacy) |
+| Find a receipt or fix a problem | [Frequently asked questions](https://github.com/ej3mpl0/atallo-cli/wiki/Frequently-asked-questions) |
 
-### Se xa tes unha copia de Atallo
+### Already have Atallo?
 
-Executa `node atallo.mjs --help` no cartafol do proxecto. Se non aparecen `calendario`, `cambios` e `arquivo`, tes unha copia anterior ás funcións que describe esta wiki. Para actualizar un clon de `main` sen cambios propios, detén o servidor e executa estas ordes.
+Run `node atallo.mjs --help` in the project folder. If `calendario`, `cambios` or `arquivo` is missing, your copy predates those features. For a clean Git checkout on `main`, stop the server with **Ctrl+C** and run the following commands.
 
 ```sh
 git pull --ff-only
@@ -26,8 +28,8 @@ node atallo.mjs --help
 node atallo.mjs web --abrir
 ```
 
-Se Git indica que hai cambios locais ou que non pode avanzar, conserva o teu traballo e revisa a copia antes de continuar. A orde `node atallo.mjs actualizar` renova [os datos da guía](https://github.com/ej3mpl0/atallo-cli/wiki/Actualizar-os-datos). Para incorporar funcións novas cómpre actualizar o código.
+If Git reports local changes or cannot fast-forward, review your work before updating. To refresh just the catalogue data, run `node atallo.mjs actualizar`.
 
-### Para quen traballa co código
+### Developer resources
 
-[Ordes do terminal](https://github.com/ej3mpl0/atallo-cli/wiki/Terminal) · [API local](https://github.com/ej3mpl0/atallo-cli/wiki/API-local) · [Actualizar os datos](https://github.com/ej3mpl0/atallo-cli/wiki/Actualizar-os-datos) · [Desenvolvemento e probas](https://github.com/ej3mpl0/atallo-cli/wiki/Desenvolvemento) · [Repositorio](https://github.com/ej3mpl0/atallo-cli)
+[Terminal commands](https://github.com/ej3mpl0/atallo-cli/wiki/Terminal) · [Local API](https://github.com/ej3mpl0/atallo-cli/wiki/Local-API) · [Development and testing](https://github.com/ej3mpl0/atallo-cli/wiki/Development) · [Sources and licences](https://github.com/ej3mpl0/atallo-cli/wiki/Sources-and-licences) · [Repository](https://github.com/ej3mpl0/atallo-cli)
