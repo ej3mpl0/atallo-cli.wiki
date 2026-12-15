@@ -24,7 +24,7 @@ In this example, [IN425B, edition 2026/1](https://sede.xunta.gal/gl/detalle-proc
 
 Open [Cambios](https://atallo-cli.vercel.app/?vista=cambios) and search by code. Filter by **Altas** (added), **Baixas** (removed) or **Cambios** (revised). For a revision, compare **Antes** with the new values. The timestamp is when Atallo detected the difference, which can be later than publication.
 
-A removal means a code disappeared from the guide between two checks. Verify any closure on the official page. History starts with the first available snapshot and can miss listings that appeared and disappeared between checks. The hosted app shows the history included in its deployed files.
+A removal means a code disappeared from the guide between two checks. Verify any closure on the official page. History starts with the first available snapshot and can miss listings that appeared and disappeared between checks. The [hosted catalogue updates automatically](https://github.com/ej3mpl0/atallo-cli/wiki/Catalogue-updates). Choose **Buscar cambios** to load the latest publication. Checks that find no changes leave the history as it was.
 
 ## Find an older edition
 

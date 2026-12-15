@@ -20,7 +20,7 @@ The application period may be upcoming, closed or awaiting verification. The cat
 
 ### Where did yesterday’s listing go?
 
-Search for the code without filters. Check **Catálogo → Anteriores** and look in **Cambios** for a removal or revision. In the local app, choose **Actualizar agora**. Compare the result with the [official guide](https://sede.xunta.gal/gl/guia-de-procedementos-e-servizos). A removal alone does not establish a closing date. See [calendar and change history](https://github.com/ej3mpl0/atallo-cli/wiki/Calendar-and-change-history).
+Search for the code without filters. Check **Catálogo → Anteriores** and look in **Cambios** for a removal or revision. Choose **Buscar cambios** on the website or **Actualizar agora** in the local app. Compare the result with the [official guide](https://sede.xunta.gal/gl/guia-de-procedementos-e-servizos). A removal alone does not establish a closing date. See [calendar and change history](https://github.com/ej3mpl0/atallo-cli/wiki/Calendar-and-change-history).
 
 ### Why does Atallo ask for a blank file before I can resume my PDF?
 

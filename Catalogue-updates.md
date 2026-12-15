@@ -1,6 +1,13 @@
 ## Which copy am I using?
 
-The [hosted app](https://atallo-cli.vercel.app/) reads the catalogue, deadlines and history published with the website. Open **Fontes** or **Fuentes** to check the snapshot date. The calendar uses the time in Madrid to show which application windows are open. New announcements appear when a new catalogue is deployed.
+The [hosted app](https://atallo-cli.vercel.app/) updates automatically even if your computer is off. Atallo checks the Xunta after six hours, when the date changes in Madrid and as known opening and closing times pass. The calendar uses Madrid time to show whether a published application window is open.
+
+- Check **Última comprobación** in the catalogue, calendar or history to see when Atallo last checked the source.
+- A visible tab checks for a new publication every five minutes, when you return to it and when you reconnect. Choose **Buscar cambios** to check immediately.
+- If a procedure changes while you are preparing an application, Atallo keeps the form open and applies the new catalogue when you leave. Save your PDF before closing the editor.
+- If a download fails, the open tab keeps the last valid data. Check any urgent deadline on the [official page](https://sede.xunta.gal/gl/guia-de-procedementos-e-servizos). See [recent checks](https://github.com/ej3mpl0/atallo-cli/actions/workflows/catalogue.yml) for the publication status.
+
+## Refresh your local copy
 
 The [local app](https://github.com/ej3mpl0/atallo-cli/wiki/Getting-started) can fetch new data automatically. To refresh dates and links immediately, open a terminal in the project folder and run the following command. You need internet access and Python 3.9 or later. Check your installation with `python --version` on Windows or `python3 --version` on macOS and Linux.
 
@@ -36,7 +43,7 @@ ATALLO_OFFLINE=1 node atallo.mjs web
 
 Offline mode keeps search and the calendar available. It disables catalogue updates, live requirements and automatic downloads of blank forms. External links still open their destinations if you have a connection.
 
-## If an update fails
+## If a local update fails
 
 1. Check your connection, system clock, Python version and offline setting. Let any other update finish.
 2. Atallo keeps the last valid snapshot if the download fails, the bilingual records disagree on key fields, fewer than 500 listings arrive or more than 10% of the catalogue disappears. If the local catalogue is unreadable, it falls back to the bundled copy.

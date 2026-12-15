@@ -22,6 +22,7 @@ You can search in either language. Try **Quero pescar** or **Quiero pescar** (�
 | Copy individual values | Copiar datos para o formulario | Copiar datos para el formulario |
 | Save dates to your calendar | Gardar datas .ics | Guardar fechas .ics |
 | Browse previous listings | Catálogo → Anteriores | Catálogo → Anteriores |
+| Check for a newer publication on the website | Buscar cambios | Buscar cambios |
 | Refresh the local catalogue | Actualizar agora | Actualizar ahora |
 | End a linked terminal session | Desvincular | Desvincular |
 | Leave the conversation | Borrar e saír | Borrar y salir |

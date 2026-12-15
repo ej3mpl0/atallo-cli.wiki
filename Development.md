@@ -10,7 +10,7 @@ Run commands from the [repository root](https://github.com/ej3mpl0/atallo-cli). 
 | PDF editing | `web/modelo-core.mjs` handles personal PDFs. `web/impreso-core.mjs` and `web/impreso-editor.mjs` handle catalogue forms. | `node --test test/modelo.test.mjs test/impreso.test.mjs` |
 | Dates and history | `web/calendario.mjs`, `web/cambios.mjs` and `web/arquivo.mjs`. | `node --test test/calendario.test.mjs test/cambios.test.mjs test/arquivo.test.mjs` |
 | Local server and sessions | `atallo.mjs` starts the server, `servidor.mjs` defines routes and public files, and `modelos.mjs` validates the edition before fetching. | `node --test servidor.test.mjs` |
-| Automatic updates | `sincronizacion.mjs` decides when to check. `actualizar.py` validates and publishes snapshots. | `node --test test/sincronizacion.test.mjs` and the Python tests. |
+| Automatic updates | `sincronizacion.mjs` decides when to check. `actualizar.py` builds the snapshot and `web/publicacion.mjs` checks the files before a browser switches versions. | `node --test test/sincronizacion.test.mjs test/publicacion.test.mjs` and the Python tests. |
 | Agent integration | `mcp.mjs` handles local stdio. `mcp-tools.mjs` defines the tools. The CLI and MCP share catalogue logic in `consultas.mjs`. | `node --test test/mcp.test.mjs` |
 
 ## Verify a change
@@ -27,9 +27,19 @@ Use [offline mode](https://github.com/ej3mpl0/atallo-cli/wiki/Catalogue-updates)
 
 ## Static hosting
 
-The [public website](https://atallo-cli.vercel.app/) is deployed from `main`. [vercel.json](https://github.com/ej3mpl0/atallo-cli/blob/main/vercel.json) selects the Other preset, skips installation and compilation, and publishes only `web/`. The browser requests images, fonts, data and PDF workers directly. There are no Vercel Functions, image transformations, analytics scripts or scheduled jobs.
+The [public website](https://atallo-cli.vercel.app/) is deployed from `main`. [vercel.json](https://github.com/ej3mpl0/atallo-cli/blob/main/vercel.json) selects the Other preset, skips installation and compilation, and publishes only `web/`. The browser requests images, fonts, data and PDF workers directly. There are no Vercel Functions, image transformations, analytics scripts or Vercel Cron Jobs.
 
-Keep personal files outside `web/`. When adding an asset, also check the public list in `servidor.mjs` and the extensions in `.vercelignore`. A static deployment has no local API, linked session or live updater. The host serves the snapshot committed to the repository. The website can still open compatible forms from verified blank files.
+Keep personal files outside `web/`. When adding an asset, also check the public list in `servidor.mjs` and the extensions in `.vercelignore`. The public site can open compatible forms from verified blank files. The local API and linked sessions require a local server.
+
+## Automatic publication
+
+The [GitHub Actions workflow](https://github.com/ej3mpl0/atallo-cli/actions/workflows/catalogue.yml) is scheduled every 15 minutes. [GitHub can delay scheduled jobs](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule). Each run checks the same six-hour interval, change of day in Madrid and dated events as the local server. To force a refresh, choose **Run workflow** on `main`.
+
+1. `node scripts/actualizar-web.mjs` reads the last public snapshot. When due, it runs `actualizar.py` and checks the result. Add `--force` to skip the time check. Both commands can write to `web/`.
+2. The workflow stages only `catalogo.json`, `servizos.json`, `documentos.json` and `cambios.json` in `web/`. It pushes to `main` without forcing. A concurrent change to the branch takes priority. A check can advance the timestamp without creating an entry in **Cambios**.
+3. Vercel publishes the new revision. Visible tabs check the catalogue version every five minutes and when they regain visibility or connectivity. A new snapshot is held until an active procedure closes. On failure, the tab keeps its last valid copy.
+
+The [workflow file](https://github.com/ej3mpl0/atallo-cli/blob/main/.github/workflows/catalogue.yml) restricts publication to the upstream repository and `main`. It uses the GitHub job token for the push. Vercel credentials and local profiles are unnecessary.
 
 ## How a catalogue is built
 

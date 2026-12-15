@@ -10,7 +10,8 @@ Use a trusted device. Search with a public code or a few keywords. Leave names, 
 | Search in the web app | The browser matches your query against the downloaded catalogue. The optional local search API is available separately. |
 | Fill in a profile or prepare a PDF | The tab processes your profile, answers and selected files. Atallo keeps them out of requests to the local server and the static host. |
 | Link the terminal | The local server holds the procedure code, language and checked steps. The terminal shows your progress. |
-| Refresh the catalogue | The local updater requests public data from the Xunta. It may run in the background. |
+| Check for updates on the website | Your tab checks the version of a public JSON file on Vercel. GitHub Actions fetches the Xunta feeds independently. These checks do not send your searches, PDF or answers. |
+| Refresh the local catalogue | The local updater requests public data from the Xunta. It may run in the background. |
 | Request requirements or a blank form | The local server receives a code, year, publication number, language and, for a PDF, document number. It looks up the public source without sending your answers. |
 | Follow an official link | The destination service handles the visit. Check its address before entering credentials. |
 

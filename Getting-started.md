@@ -1,6 +1,6 @@
 ## Choose how to use Atallo
 
-**[In your browser](https://atallo-cli.vercel.app/)** you can search the published catalogue, check dates, export calendar entries and prepare paperwork without installing anything. For compatible PDFs, download the blank original from the Xunta first and select it in Atallo. [How to open and save forms](https://github.com/ej3mpl0/atallo-cli/wiki/Forms-and-attachments).
+**[In your browser](https://atallo-cli.vercel.app/)** you can search the [automatically updated catalogue](https://github.com/ej3mpl0/atallo-cli/wiki/Catalogue-updates), check dates, export calendar entries and prepare paperwork without installing anything. For compatible PDFs, download the blank original from the Xunta first and select it in Atallo. [How to open and save forms](https://github.com/ej3mpl0/atallo-cli/wiki/Forms-and-attachments).
 
 **On your computer** you can also refresh the catalogue from the Xunta, fetch current requirements and open more forms directly. Use Node.js 22 or 24, a recent browser and, for updates and live requirements, Python 3.9 or later. No account or package installation is required.
 
